@@ -25,9 +25,9 @@ import {
   getMediaYear,
 } from "../utils/constants";
 
-import Loader from "../Components/common/Loader";
-import ErrorMessage from "../Components/common/ErrorMessage";
-import MovieSection from "../Components/movies/MovieSection";
+import Loader from "../components/common/Loader";
+import ErrorMessage from "../components/common/ErrorMessage";
+import MovieSection from "../components/movies/MovieSection";
 
 const Home = () => {
   const dispatch = useDispatch();

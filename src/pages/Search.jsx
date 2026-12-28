@@ -9,12 +9,12 @@ import {
   searchMedia,
 } from "../features/movies/movieSlice";
 
-import SearchBar from "../Components/movies/SearchBar";
-import MovieGrid from "../Components/movies/MovieGrid";
+import SearchBar from "../components/movies/SearchBar";
+import MovieGrid from "../components/movies/MovieGrid";
 
-import Loader from "../Components/common/Loader";
-import ErrorMessage from "../Components/common/ErrorMessage";
-import EmptyState from "../Components/common/EmptyState";
+import Loader from "../components/common/Loader";
+import ErrorMessage from "../components/common/ErrorMessage";
+import EmptyState from "../components/common/EmptyState";
 
 const Search = () => {
   const dispatch = useDispatch();

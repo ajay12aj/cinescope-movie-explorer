@@ -2,8 +2,8 @@
 import { useSelector } from "react-redux";
 import { Bookmark, Clapperboard } from "lucide-react";
 
-import MovieGrid from "../Components/movies/MovieGrid";
-import EmptyState from "../Components/common/EmptyState";
+import MovieGrid from "../components/movies/MovieGrid";
+import EmptyState from "../components/common/EmptyState";
 
 const Watchlist = () => {
   const items = useSelector((state) => state.watchlist.items);
